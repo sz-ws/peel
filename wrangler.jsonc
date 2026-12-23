@@ -1,0 +1,22 @@
+{
+  "name": "peel-reader",
+  "main": "worker/src/index.js",
+  "compatibility_date": "2026-12-01",
+  "vars": {
+    // "free": the page is passed on with peel added, and read in the visitor's browser. Fits the free plan.
+    // "paid": every page is opened in Kitesurf and read here, for curl and other programs. Needs Workers Paid.
+    "PLAN": "free",
+    // The browser "paid" uses: "kitesurf", "chromium" or "off".
+    "BROWSER_ENGINE": "kitesurf"
+  },
+  // peel.js and the script added to pages, served without running the Worker.
+  "assets": { "directory": "dist" },
+  "browser": { "binding": "BROWSER" },
+  // Requests per minute, per key or per IP address.
+  "ratelimits": [
+    { "name": "READ_LIMIT", "namespace_id": "7301", "simple": { "limit": 30, "period": 60 } },
+    { "name": "RENDER_LIMIT", "namespace_id": "7302", "simple": { "limit": 30, "period": 60 } }
+  ],
+  // The addresses people read may hold private tokens: keep them out of the logs.
+  "observability": { "enabled": true, "logs": { "invocation_logs": false }, "traces": { "enabled": false } }
+}

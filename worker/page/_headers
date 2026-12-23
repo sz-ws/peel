@@ -1,0 +1,4 @@
+# The scripts are loaded by pages that have an origin of their own.
+/*
+  Access-Control-Allow-Origin: *
+  X-Content-Type-Options: nosniff

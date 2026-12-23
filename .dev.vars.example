@@ -1,0 +1,2 @@
+# The password for this Worker. Until it is set, the Worker refuses everyone.
+KEY=

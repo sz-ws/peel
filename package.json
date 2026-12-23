@@ -1,0 +1,51 @@
+{
+  "name": "@sz-ws/peel",
+  "version": "6.1.0",
+  "description": "Title, authors, date and body text from the HTML of Chinese and English articles",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./dist/peel.js",
+  "types": "./dist/peel.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/peel.d.ts",
+      "default": "./dist/peel.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "MODEL_CARD.md",
+    "MODEL_CARD.zh-TW.md",
+    "BENCHMARKS.md",
+    "NOTICE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test test/*.test.js worker/test/*.test.js",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  },
+  "cloudflare": {
+    "label": "peel reader",
+    "products": [
+      "Workers",
+      "Browser Run"
+    ],
+    "bindings": {
+      "KEY": {
+        "description": "The password for your Worker. Make one with `openssl rand -base64 32`."
+      },
+      "PLAN": {
+        "description": "`free` reads pages in the visitor's browser. `paid` reads them here with Kitesurf, works with curl, and needs **Workers Paid**."
+      },
+      "BROWSER_ENGINE": {
+        "description": "The browser `paid` uses: `kitesurf`, `chromium` or `off`."
+      }
+    }
+  }
+}
