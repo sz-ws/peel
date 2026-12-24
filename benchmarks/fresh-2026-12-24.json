@@ -7,7 +7,7 @@
  "tools": [
   {
    "name": "peel v6.1",
-   "ms": 74.7,
+   "ms": 66.2,
    "scores": {
     "zh": {
      "article": [
@@ -58,6 +58,64 @@
      ],
      "all": [
       71,
+      87
+     ]
+    }
+   }
+  },
+  {
+   "name": "peel v6.2",
+   "ms": 25.7,
+   "scores": {
+    "zh": {
+     "article": [
+      78,
+      81
+     ],
+     "title": [
+      77,
+      79
+     ],
+     "date": [
+      76,
+      78
+     ],
+     "authors": [
+      61,
+      76
+     ],
+     "body": [
+      75,
+      76
+     ],
+     "all": [
+      56,
+      73
+     ]
+    },
+    "en": {
+     "article": [
+      93,
+      94
+     ],
+     "title": [
+      89,
+      90
+     ],
+     "date": [
+      90,
+      90
+     ],
+     "authors": [
+      80,
+      91
+     ],
+     "body": [
+      87,
+      92
+     ],
+     "all": [
+      73,
       87
      ]
     }
@@ -181,7 +239,7 @@
   },
   {
    "name": "webxtract 0.0.6 Markdown",
-   "ms": 7.9,
+   "ms": 8,
    "scores": {
     "zh": {
      "article": [
@@ -244,6 +302,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -254,6 +313,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "date",
      "all"
@@ -267,6 +327,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "title",
      "authors",
@@ -281,6 +342,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -291,6 +353,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -304,6 +367,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -314,6 +378,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -324,6 +389,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -343,6 +409,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -353,6 +420,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -363,6 +431,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -373,6 +442,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -386,6 +456,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -396,6 +467,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -406,6 +478,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -419,6 +492,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -429,6 +503,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -439,6 +514,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [
      "authors",
@@ -455,6 +531,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -465,6 +542,10 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "peel v6.2": [
      "authors",
      "all"
     ],
@@ -487,6 +568,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -497,6 +579,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -516,6 +599,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -535,6 +619,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -545,6 +630,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -555,6 +641,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -568,6 +655,7 @@
      "authors",
      "all"
     ],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -578,6 +666,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -597,6 +686,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -607,6 +697,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -617,6 +708,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -627,6 +719,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -637,6 +730,10 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "peel v6.2": [
      "authors",
      "all"
     ],
@@ -659,6 +756,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -672,6 +770,7 @@
      "authors",
      "all"
     ],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -693,6 +792,9 @@
     "peel v6.1": [
      "article"
     ],
+    "peel v6.2": [
+     "article"
+    ],
     "webxtract 0.0.3": [
      "authors"
     ],
@@ -709,6 +811,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -722,6 +825,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -732,6 +836,11 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [
+     "authors",
+     "body",
+     "all"
+    ],
+    "peel v6.2": [
      "authors",
      "body",
      "all"
@@ -758,6 +867,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -768,6 +878,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -778,6 +889,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -788,6 +900,10 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "peel v6.2": [
      "authors",
      "all"
     ],
@@ -807,6 +923,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -817,6 +934,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [
      "article"
@@ -831,6 +949,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -841,6 +960,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "date",
      "all"
@@ -860,6 +980,10 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "peel v6.2": [
      "authors",
      "all"
     ],
@@ -885,6 +1009,10 @@
      "authors",
      "all"
     ],
+    "peel v6.2": [
+     "authors",
+     "all"
+    ],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -898,6 +1026,7 @@
      "authors",
      "all"
     ],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -908,6 +1037,11 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [
+     "title",
+     "authors",
+     "all"
+    ],
+    "peel v6.2": [
      "title",
      "authors",
      "all"
@@ -925,6 +1059,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -935,6 +1070,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "body",
      "all"
@@ -954,6 +1090,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -964,6 +1101,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -974,6 +1112,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -984,6 +1123,10 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "peel v6.2": [
      "authors",
      "all"
     ],
@@ -1006,6 +1149,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1016,6 +1160,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1026,6 +1171,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [
      "body",
@@ -1042,6 +1188,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "body",
      "all"
@@ -1064,6 +1211,10 @@
      "body",
      "all"
     ],
+    "peel v6.2": [
+     "body",
+     "all"
+    ],
     "webxtract 0.0.3": [
      "body",
      "all"
@@ -1083,6 +1234,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1093,6 +1245,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1103,6 +1256,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "date",
      "all"
@@ -1122,6 +1276,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1132,6 +1287,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [
      "body",
@@ -1145,6 +1301,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1155,6 +1312,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "body",
      "all"
@@ -1168,6 +1326,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1178,6 +1337,10 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [
+     "body",
+     "all"
+    ],
+    "peel v6.2": [
      "body",
      "all"
     ],
@@ -1200,6 +1363,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [
      "body",
@@ -1216,6 +1380,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1226,6 +1391,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1239,6 +1405,7 @@
      "authors",
      "all"
     ],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -1252,6 +1419,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [
      "authors",
@@ -1268,6 +1436,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [
      "body",
@@ -1284,6 +1453,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [
      "article"
@@ -1298,6 +1468,10 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [
+     "authors",
+     "all"
+    ],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -1317,6 +1491,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [
      "authors",
@@ -1333,6 +1508,11 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [
+     "body",
+     "all"
+    ],
+    "peel v6.2": [
+     "authors",
      "body",
      "all"
     ],
@@ -1355,6 +1535,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1365,6 +1546,10 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [
+     "authors",
+     "all"
+    ],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1375,6 +1560,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1385,6 +1571,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1395,6 +1582,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1405,6 +1593,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1415,6 +1604,10 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [
+     "body",
+     "all"
+    ],
+    "peel v6.2": [
      "body",
      "all"
     ],
@@ -1437,6 +1630,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1447,6 +1641,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1457,6 +1652,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1467,6 +1663,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1477,6 +1674,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": [
@@ -1490,6 +1688,7 @@
    "lang": "en",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1500,6 +1699,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [
      "authors",
@@ -1516,6 +1716,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1526,6 +1727,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1536,6 +1738,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1546,6 +1749,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1556,6 +1760,12 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [
+     "title",
+     "date",
+     "authors",
+     "all"
+    ],
+    "peel v6.2": [
      "title",
      "date",
      "authors",
@@ -1580,6 +1790,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1590,6 +1801,10 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "peel v6.2": [
      "authors",
      "all"
     ],
@@ -1612,6 +1827,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "body",
@@ -1629,6 +1845,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1639,6 +1856,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1652,6 +1870,7 @@
      "authors",
      "all"
     ],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -1674,6 +1893,7 @@
      "authors",
      "all"
     ],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -1693,6 +1913,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [
      "authors",
@@ -1711,6 +1932,9 @@
     "peel v6.1": [
      "article"
     ],
+    "peel v6.2": [
+     "article"
+    ],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [
      "article"
@@ -1725,6 +1949,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1738,6 +1963,7 @@
      "authors",
      "all"
     ],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -1751,6 +1977,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "body",
      "all"
@@ -1764,6 +1991,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "date",
      "authors",
@@ -1787,6 +2015,10 @@
      "authors",
      "all"
     ],
+    "peel v6.2": [
+     "authors",
+     "all"
+    ],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -1806,6 +2038,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -1819,6 +2052,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1829,6 +2063,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -1845,6 +2080,10 @@
      "authors",
      "all"
     ],
+    "peel v6.2": [
+     "authors",
+     "all"
+    ],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": [
@@ -1858,6 +2097,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [
      "article",
@@ -1881,6 +2121,10 @@
      "authors",
      "all"
     ],
+    "peel v6.2": [
+     "authors",
+     "all"
+    ],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -1900,6 +2144,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -1913,6 +2158,9 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [
+     "article"
+    ],
+    "peel v6.2": [
      "article"
     ],
     "webxtract 0.0.3": [],
@@ -1934,6 +2182,9 @@
     "peel v6.1": [
      "article"
     ],
+    "peel v6.2": [
+     "article"
+    ],
     "webxtract 0.0.3": [
      "article"
     ],
@@ -1953,6 +2204,10 @@
      "authors",
      "all"
     ],
+    "peel v6.2": [
+     "authors",
+     "all"
+    ],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1963,6 +2218,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -1973,6 +2229,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -1992,6 +2249,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -2002,6 +2260,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -2021,6 +2280,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -2034,6 +2294,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "body",
@@ -2051,6 +2312,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -2061,6 +2323,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -2074,6 +2337,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -2087,6 +2351,10 @@
      "title",
      "all"
     ],
+    "peel v6.2": [
+     "title",
+     "all"
+    ],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -2097,6 +2365,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -2110,6 +2379,10 @@
      "date",
      "all"
     ],
+    "peel v6.2": [
+     "date",
+     "all"
+    ],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -2120,6 +2393,10 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "peel v6.2": [
      "authors",
      "all"
     ],
@@ -2139,6 +2416,7 @@
      "authors",
      "all"
     ],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -2161,6 +2439,10 @@
      "authors",
      "all"
     ],
+    "peel v6.2": [
+     "authors",
+     "all"
+    ],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -2180,6 +2462,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -2190,6 +2473,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -2203,6 +2487,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -2213,6 +2498,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -2232,6 +2518,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "date",
      "authors",
@@ -2254,6 +2541,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [
      "article",
@@ -2273,6 +2561,10 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "peel v6.2": [
      "authors",
      "all"
     ],
@@ -2298,6 +2590,10 @@
      "authors",
      "all"
     ],
+    "peel v6.2": [
+     "authors",
+     "all"
+    ],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -2317,6 +2613,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -2327,6 +2624,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -2337,6 +2635,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -2347,6 +2646,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -2360,6 +2660,10 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "peel v6.2": [
      "authors",
      "all"
     ],
@@ -2382,6 +2686,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [
      "body",
@@ -2398,6 +2703,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -2408,6 +2714,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "body",
      "all"
@@ -2427,6 +2734,10 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [
+     "body",
+     "all"
+    ],
+    "peel v6.2": [
      "body",
      "all"
     ],
@@ -2455,6 +2766,9 @@
     "peel v6.1": [
      "authors"
     ],
+    "peel v6.2": [
+     "authors"
+    ],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -2465,6 +2779,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "body",
      "all"
@@ -2481,6 +2796,7 @@
      "authors",
      "all"
     ],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -2500,6 +2816,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -2510,6 +2827,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [
      "title",
@@ -2526,6 +2844,10 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [
+     "authors",
+     "all"
+    ],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -2548,6 +2870,7 @@
      "authors",
      "all"
     ],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -2573,6 +2896,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -2583,6 +2907,10 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "peel v6.2": [
      "authors",
      "all"
     ],
@@ -2604,6 +2932,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -2614,6 +2943,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [
      "body",
@@ -2630,6 +2960,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -2640,6 +2971,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [
      "authors",
@@ -2656,6 +2988,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -2669,6 +3002,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [
      "article",
@@ -2687,6 +3021,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [
      "authors",
      "all"
@@ -2708,6 +3043,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -2718,6 +3054,7 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [],
+    "peel v6.2": [],
     "webxtract 0.0.3": [],
     "webxtract 0.0.6": [],
     "webxtract 0.0.6 Markdown": []
@@ -2728,6 +3065,10 @@
    "lang": "zh",
    "wrong": {
     "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "peel v6.2": [
      "authors",
      "all"
     ],

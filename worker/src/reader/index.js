@@ -20,7 +20,7 @@ const HELP = `在網址前面加上這個服務的位址：
 const wantsJson = request => /application\/json/i.test(request.headers.get('accept') ?? '')
 const reply = (text, type, status = 200, extra = {}) => new Response(text, { status, headers: { 'content-type': `${type}; charset=utf-8`, 'x-content-type-options': 'nosniff', vary: 'accept', ...extra } })
 
-const read = (html, url) => {
+export const read = (html, url) => {
   const { blocks, ...article } = peel(html, { url })
   return { url, ...article, markdown: toMarkdown(html, blocks) }
 }
@@ -32,13 +32,13 @@ function show(a, json) {
 }
 
 /** Plain request first; open a browser only when hardly any text came back. `keep` is false when the browser was needed but unavailable. */
-async function readUrl(start, { env, who, ownHost, engine, get }) {
+async function readUrl(start, { env, who, ownHost, engine, get, parse }) {
   const { url, html } = await fetchPage(start, ownHost, get)
-  const plain = read(html, url.href)
+  const plain = await parse(html, url.href)
   if (engine === 'fetch' || engine !== 'browser' && plain.bodyText.length >= THIN || !env.BROWSER) return { article: plain, keep: true }
   try {
     await count(env.RENDER_LIMIT, who)
-    const rendered = read(await renderPage(url, env.BROWSER), url.href)
+    const rendered = await parse(await renderPage(url, env.BROWSER), url.href)
     return { article: engine === 'browser' || rendered.bodyText.length > plain.bodyText.length ? rendered : plain, keep: true }
   } catch (e) {
     if (engine === 'browser') throw e
@@ -47,13 +47,14 @@ async function readUrl(start, { env, who, ownHost, engine, get }) {
   }
 }
 
-export async function handle(request, env, ctx, { get = fetch, cache = globalThis.caches?.default } = {}) {
+// `parse` is how a page becomes an article. A server with other callers to answer passes one that runs `read` off its main thread, with a time limit.
+export async function handle(request, env, ctx, { get = fetch, cache = globalThis.caches?.default, parse = read } = {}) {
   const here = new URL(request.url), raw = request.url.slice(here.origin.length + 1), json = wantsJson(request)
   if (request.method === 'POST' && here.pathname === '/') {
     await count(env.READ_LIMIT, await admit(request, env))
     const html = toText(await readAll(request.body), request.headers.get('content-type') ?? '')
     if (!html.trim()) throw new Problem(400, 'empty', '沒有收到 HTML。')
-    return show(read(html, here.searchParams.get('url') ?? ''), json)
+    return show(await parse(html, here.searchParams.get('url') ?? ''), json)
   }
   if (request.method !== 'GET') throw new Problem(405, 'method', '只支援 GET 與 POST。')
   if (here.pathname === '/') return reply(HELP, 'text/plain')
@@ -65,7 +66,7 @@ export async function handle(request, env, ctx, { get = fetch, cache = globalThi
   const key = new Request(`${here.origin}/cache?${new URLSearchParams({ u: url.href, f: json ? 'json' : 'md', e: engine })}`)
   const hit = request.headers.get('x-no-cache') ? null : await cache?.match(key)
   if (hit) { const res = new Response(hit.body, hit); res.headers.set('vary', 'accept'); res.headers.set('cache-control', 'private, no-cache'); return res }
-  const { article, keep } = await readUrl(url, { env, who, ownHost: here.host, engine, get }), res = show(article, json)
+  const { article, keep } = await readUrl(url, { env, who, ownHost: here.host, engine, get, parse }), res = show(article, json)
   if (cache && keep) {
     const copy = new Response(res.clone().body, res)
     copy.headers.set('cache-control', `max-age=${CACHE_SECONDS}`)

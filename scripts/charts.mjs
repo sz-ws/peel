@@ -2,7 +2,8 @@
 import { readFileSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
 const at = (...p) => path.join(import.meta.dirname, '..', ...p), history = JSON.parse(readFileSync(at('benchmarks/history.json'), 'utf8'))
-const rival = history.filter(v => v.version === 'webxtract').at(-1), RIVAL = `webxtract ${rival.release}`, other = rival.scores, latest = history.filter(v => v.version !== 'webxtract').at(-1), ours = latest.scores
+// "rich" is webxtract asked for Markdown as well, its better mode.
+const theirs = v => v.version.startsWith('webxtract'), rival = history.filter(theirs).at(-1), RIVAL = rival.version.replace(' rich', ''), other = rival.scores, latest = history.filter(v => !theirs(v)).at(-1), ours = latest.scores
 const pct = ([right, all]) => (100 * right / all).toFixed(1)
 const T = {
   en: { file: 'README.md', fields: { title: 'Title', date: 'Date', authors: 'Authors', body: 'Text', all: 'All four right' }, article: 'Is it an article?', corner: 'Field', zh: 'Chinese', en: 'English',
@@ -43,7 +44,7 @@ function chart(t, c) {
   const css = `${FONTS}text{fill:${c.ink}}.h{font:400 32px Newsreader,Georgia,"Noto Serif CJK TC","Songti TC",serif}.l{font:400 21px Newsreader,Georgia,"Noto Serif CJK TC","Songti TC",serif}.m{font:13px "JetBrains Mono",ui-monospace,Menlo,Consolas,${cjk}}.v{font:12px "JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;paint-order:stroke;stroke:${c.paper};stroke-width:4px}.b{font-weight:700}.s{fill:${c.mute}}.i{fill:${c.paper}}`
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${t.head}"><style>${css}</style><rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" fill="${c.paper}" stroke="${c.ink}"/>${out.join('')}</svg>\n`
 }
-const pair = (g, f) => { const a = pct(ours[g][f]), b = pct(other[g][f]); return [a, b].map((v, i) => +v >= Math.max(a, b) ? `**${v}%**` : `${v}%`) }
+const pair = (g, f) => { const a = pct(ours[g][f]), b = pct(other[g][f]); return f === 'all' && g.length === 2 ? [a, b].map(v => +v >= Math.max(a, b) ? `**${v}%**` : `${v}%`) : [`${a}%`, `${b}%`] }
 const table = (t, groups) => [`| ${t.corner} | ${groups.flatMap(([, n]) => [`${n} peel`, `${n} ${RIVAL}`]).join(' | ')} |`, `|---|${'---:|'.repeat(groups.length * 2)}`, ...Object.entries({ article: t.article, ...t.fields }).map(([f, n]) => `| ${n} | ${groups.flatMap(([g]) => pair(g, f)).join(' | ')} |`)].join('\n')
 for (const [lang, t] of Object.entries(T)) {
   for (const mode of ['light', 'dark']) writeFileSync(at(`assets/benchmark-${lang}-${mode}.svg`), chart(t, INK[mode]))

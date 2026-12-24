@@ -1,6 +1,6 @@
 {
   "name": "@sz-ws/peel",
-  "version": "6.1.0",
+  "version": "6.2.0",
   "description": "Title, authors, date and body text from the HTML of Chinese and English articles",
   "private": true,
   "license": "Apache-2.0",

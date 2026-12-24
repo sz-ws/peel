@@ -8,43 +8,45 @@ Takes the title, authors, publication date and text from the HTML of an article 
 
 | Item | Details |
 |---|---|
-| Version | v6.1 (package 6.1.0), 2026-12-23 |
+| Version | v6.2 (package 6.2.0), 2026-12-24 |
 | Languages | Chinese (Traditional and Simplified) and English, detected by itself |
 | Input | A string of HTML, with the address if you have it |
 | Output | Title, authors, date, text, whether it is an article, and a score |
 | Type | Decision trees, hashed score tables and a small neural network. Not a large language model |
-| Size | 905 KB, 593 KB gzipped |
+| Size | 1,358 KB, 924 KB gzipped |
 | Runs on | Plain JavaScript, no network, no GPU. Tried in Node 26, Bun, Deno and Chromium |
-| Speed | Median 30 ms a page, 95% of pages within 63 ms (Apple M3 Pro, Node 26) |
+| Speed | Median 11 ms a page, 95% of pages within 21 ms (Apple M3 Pro, Node 26, the faster of two readings of each page) |
 | License | Apache-2.0 |
 
 ## Scores
 
-The test has 1,391 pages from 437 sites, none of them used in training. webxtract 0.0.3 is the open source tool we compare with, on the same pages with the same scoring.
+The test has 1,391 pages from 437 sites, none of them used in training. webxtract 0.0.6 is the open source tool we compare with, on the same pages with the same scoring.
 
 | Field | Chinese peel | Chinese webxtract | English peel | English webxtract |
 |---|---:|---:|---:|---:|
-| Is it an article? | **95.7%** | 94.3% | **96.9%** | 94.5% |
-| Title | **98.2%** | 97.2% | **98.9%** | 93.9% |
-| Date | **98.3%** | 89.7% | **98.1%** | 95.0% |
-| Authors | **73.9%** | 58.4% | **82.8%** | 78.8% |
-| Text | **94.6%** | 86.2% | **93.4%** | 89.7% |
-| Title, date, authors and text all right | **68.6%** | 43.9% | **74.5%** | 67.2% |
+| Is it an article? | 95.7% | 86.5% | 96.9% | 94.0% |
+| Title | 98.2% | 96.2% | 98.9% | 95.8% |
+| Date | 98.3% | 93.6% | 97.8% | 96.4% |
+| Authors | 74.8% | 64.8% | 82.8% | 74.2% |
+| Text | 94.6% | 78.3% | 93.4% | 89.4% |
+| Title, date, authors and text all right | **69.7%** | 48.5% | **74.2%** | 60.8% |
 
-webxtract is faster: its median is 6 ms a page.
+By default webxtract gives no title or text for a page it takes for something other than an article. The table asks it for Markdown as well, which turns that off and is the fairer comparison. In its default mode it gets all four right on 45.6% of the Chinese and 61.5% of the English pages.
 
-Against webxtract 0.0.6, released on 2026-12-23, both read 175 new articles. All four right: Chinese, peel 69.9% and webxtract 58.9%; English, peel 81.6% and webxtract 69.0%, in its better mode, Markdown. See [BENCHMARKS.md](BENCHMARKS.md).
+webxtract is faster: its median is 2 to 3 ms a page.
+
+There is also a set of 175 articles published that month, which played no part in making v6.2, with answers by Claude Sonnet. All four right: Chinese, peel 76.7% and webxtract 58.9%; English, peel 83.9% and webxtract 69.0%. v6.1 got 69.9% and 81.6% there, and its distance from v6.2 may still be chance. See [BENCHMARKS.md](BENCHMARKS.md).
 
 ### News and blogs
 
 | peel | Title | Date | Authors | Text | All right |
 |---|---:|---:|---:|---:|---:|
-| Chinese news | 98.6% | 99.7% | 78.8% | 90.0% | 72.7% |
-| Chinese blogs | 97.9% | 97.0% | 69.4% | 98.6% | 65.1% |
-| English news | 98.6% | 97.6% | 88.9% | 92.0% | 76.8% |
-| English blogs | 99.4% | 98.7% | 73.9% | 95.3% | 71.0% |
+| Chinese news | 98.6% | 99.5% | 77.2% | 90.0% | 70.5% |
+| Chinese blogs | 97.9% | 97.2% | 72.5% | 98.6% | 69.0% |
+| English news | 98.6% | 97.2% | 88.4% | 92.0% | 76.3% |
+| English blogs | 99.4% | 98.7% | 74.6% | 95.3% | 71.0% |
 
-On the authors of English news, webxtract gets 90.8%, more than peel.
+webxtract is ahead on the text of English blogs: 98.0%, four pages more. On the authors of Chinese blogs the two are level; webxtract gets 73.2%.
 
 ### Ads and related stories inside the text
 
@@ -113,21 +115,38 @@ The authors field handles names that were published as bylines. Pages are proces
 2. **Text:** each block gets 39 features and four score tables, judged by two layers of decision trees. The second layer sees the first one's results for the blocks around it.
 3. **Title:** rules over the metadata, JSON-LD, `<h1>` and the text of the page.
 4. **Date:** every day on the page is listed, and decision trees pick the publication date.
-5. **Authors:** a neural network and layout rules find possible names, and two layers of decision trees choose among them.
+5. **Authors:** a neural network and layout rules find possible names, and two layers of decision trees choose among them. Each name has 73 clues, including what the meta tags and JSON-LD say about it, whether it is really the name of the site, and whether it appears in the text or in a footer or sidebar.
 6. **Is it an article?** Decision trees look at 15 features of the whole page.
 
 | Part | Bytes |
 |---|---:|
-| Neural network that finds names | 418,341 |
-| Score tables and trees for authors | 108,688 |
+| Neural network that finds names | 764,409 |
+| Score tables and trees for authors | 108,798 |
 | Score tables for text | 75,812 |
 | Trees for text | 38,307 |
-| Score tables and trees for dates | 26,522 |
+| Score tables and trees for dates | 26,586 |
 | Trees for "is it an article?" | 2,002 |
 
 ### No word lists
 
 Clues such as "reporter", "published" or "subscribe" were learned in training and are stored as numbers in the model. Only three kinds of text are written into the code: standard HTML names (such as `og:title`), date formats (including the Republic of China calendar), and punctuation and separators.
+
+## What changed from v6.1
+
+The authors and the speed. Text, titles and "is it an article?" are those of v6.1 and score the same. The ranges are 95% intervals, resampled by site.
+
+| Field | Chinese | English |
+|---|---:|---:|
+| Authors | +0.9 (−1.6 to +3.4) | 0.0 (−2.3 to +2.5) |
+| All four right | +1.1 (−1.7 to +3.8) | −0.3 (−2.5 to +1.6) |
+
+In percentage points, on the 1,391 pages.
+
+- **Authors:** within the error overall. Chinese blogs, the weak spot this version was meant to fix, moved by +3.1 (−0.2 to +6.6), and all four right there by +4.0 (+0.5 to +7.6).
+- **Speed:** the median page went from 28 to 11 ms. The network that finds names used to work through the thirteen words around every position again; now it reads each word once.
+- **Size:** from 593 to 924 KB gzipped. The network also looks at the word before, the two words before and the word after, and remembers about 24,000 clues.
+
+The design was chosen by cross-validation on the training sites. The test scores were looked at four times while v6.2 was being made.
 
 ## What changed from v5
 
