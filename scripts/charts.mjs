@@ -2,7 +2,7 @@
 import { readFileSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
 const at = (...p) => path.join(import.meta.dirname, '..', ...p), history = JSON.parse(readFileSync(at('benchmarks/history.json'), 'utf8'))
-const other = history.find(v => v.version === 'webxtract').scores, latest = history.filter(v => v.version !== 'webxtract').at(-1), ours = latest.scores
+const rival = history.filter(v => v.version === 'webxtract').at(-1), RIVAL = `webxtract ${rival.release}`, other = rival.scores, latest = history.filter(v => v.version !== 'webxtract').at(-1), ours = latest.scores
 const pct = ([right, all]) => (100 * right / all).toFixed(1)
 const T = {
   en: { file: 'README.md', fields: { title: 'Title', date: 'Date', authors: 'Authors', body: 'Text', all: 'All four right' }, article: 'Is it an article?', corner: 'Field', zh: 'Chinese', en: 'English',
@@ -23,7 +23,7 @@ function chart(t, c) {
   text(24, 36, 'Fig 1', 'm s'); box(W - 131, 21, 88, 22, c.ink); box(W - 40, 21, 16, 22, c.ink)
   text(W - 87, 36, 'pond.sz.ws', 'm i', 'text-anchor="middle"'); text(W - 32, 36, ':', 'm i', 'text-anchor="middle"')
   text(24, 84, t.head, 'h'); text(24, 110, t.sub, 'm s')
-  box(24, 129, 12, 12, c.peel); text(44, 140, `peel ${latest.version}`, 'm b'); box(150, 129, 12, 12, c.other); text(170, 140, 'webxtract', 'm')
+  box(24, 129, 12, 12, c.peel); text(44, 140, `peel ${latest.version}`, 'm b'); box(150, 129, 12, 12, c.other); text(170, 140, RIVAL, 'm')
   ;['zh', 'en'].forEach((lang, i) => {
     const top = 210 + i * 238, base = top + PLOT, y = v => base - v / 100 * PLOT
     text(24, top - 28, t[lang], 'l')
@@ -44,13 +44,13 @@ function chart(t, c) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${t.head}"><style>${css}</style><rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" fill="${c.paper}" stroke="${c.ink}"/>${out.join('')}</svg>\n`
 }
 const pair = (g, f) => { const a = pct(ours[g][f]), b = pct(other[g][f]); return [a, b].map((v, i) => +v >= Math.max(a, b) ? `**${v}%**` : `${v}%`) }
-const table = (t, groups) => [`| ${t.corner} | ${groups.flatMap(([, n]) => [`${n} peel`, `${n} webxtract`]).join(' | ')} |`, `|---|${'---:|'.repeat(groups.length * 2)}`, ...Object.entries({ article: t.article, ...t.fields }).map(([f, n]) => `| ${n} | ${groups.flatMap(([g]) => pair(g, f)).join(' | ')} |`)].join('\n')
+const table = (t, groups) => [`| ${t.corner} | ${groups.flatMap(([, n]) => [`${n} peel`, `${n} ${RIVAL}`]).join(' | ')} |`, `|---|${'---:|'.repeat(groups.length * 2)}`, ...Object.entries({ article: t.article, ...t.fields }).map(([f, n]) => `| ${n} | ${groups.flatMap(([g]) => pair(g, f)).join(' | ')} |`)].join('\n')
 for (const [lang, t] of Object.entries(T)) {
   for (const mode of ['light', 'dark']) writeFileSync(at(`assets/benchmark-${lang}-${mode}.svg`), chart(t, INK[mode]))
   const block = `<!-- benchmarks: written by scripts/charts.mjs -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/benchmark-${lang}-dark.svg">
-  <img src="assets/benchmark-${lang}-light.svg" alt="${t.head}: peel ${latest.version}, webxtract">
+  <img src="assets/benchmark-${lang}-light.svg" alt="${t.head}: peel ${latest.version}, ${RIVAL}">
 </picture>
 
 ${table(t, [['zh', t.zh], ['en', t.en]])}

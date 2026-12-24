@@ -20,7 +20,7 @@ Takes the title, authors, publication date and text from the HTML of an article 
 
 ## Scores
 
-The test has 1,391 pages from 437 sites, none of them used in training. webxtract is the open source tool we compare with, on the same pages with the same scoring.
+The test has 1,391 pages from 437 sites, none of them used in training. webxtract 0.0.3 is the open source tool we compare with, on the same pages with the same scoring.
 
 | Field | Chinese peel | Chinese webxtract | English peel | English webxtract |
 |---|---:|---:|---:|---:|
@@ -32,6 +32,8 @@ The test has 1,391 pages from 437 sites, none of them used in training. webxtrac
 | Title, date, authors and text all right | **68.6%** | 43.9% | **74.5%** | 67.2% |
 
 webxtract is faster: its median is 6 ms a page.
+
+Against webxtract 0.0.6, released on 2026-12-23, both read 175 new articles. All four right: Chinese, peel 69.9% and webxtract 58.9%; English, peel 81.6% and webxtract 69.0%, in its better mode, Markdown. See [BENCHMARKS.md](BENCHMARKS.md).
 
 ### News and blogs
 

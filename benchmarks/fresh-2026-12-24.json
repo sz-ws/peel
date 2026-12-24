@@ -1,0 +1,2751 @@
+{
+ "date": "2026-12-24",
+ "pages": 175,
+ "hosts": 174,
+ "labels": "Claude Sonnet, two independent passes",
+ "machine": "Intel N100, Node 24",
+ "tools": [
+  {
+   "name": "peel v6.1",
+   "ms": 74.7,
+   "scores": {
+    "zh": {
+     "article": [
+      78,
+      81
+     ],
+     "title": [
+      77,
+      79
+     ],
+     "date": [
+      76,
+      78
+     ],
+     "authors": [
+      56,
+      76
+     ],
+     "body": [
+      75,
+      76
+     ],
+     "all": [
+      51,
+      73
+     ]
+    },
+    "en": {
+     "article": [
+      93,
+      94
+     ],
+     "title": [
+      89,
+      90
+     ],
+     "date": [
+      90,
+      90
+     ],
+     "authors": [
+      79,
+      91
+     ],
+     "body": [
+      87,
+      92
+     ],
+     "all": [
+      71,
+      87
+     ]
+    }
+   }
+  },
+  {
+   "name": "webxtract 0.0.3",
+   "ms": 13.9,
+   "scores": {
+    "zh": {
+     "article": [
+      80,
+      81
+     ],
+     "title": [
+      79,
+      79
+     ],
+     "date": [
+      75,
+      78
+     ],
+     "authors": [
+      44,
+      76
+     ],
+     "body": [
+      69,
+      76
+     ],
+     "all": [
+      36,
+      73
+     ]
+    },
+    "en": {
+     "article": [
+      94,
+      94
+     ],
+     "title": [
+      88,
+      90
+     ],
+     "date": [
+      87,
+      90
+     ],
+     "authors": [
+      74,
+      91
+     ],
+     "body": [
+      83,
+      92
+     ],
+     "all": [
+      59,
+      87
+     ]
+    }
+   }
+  },
+  {
+   "name": "webxtract 0.0.6",
+   "ms": 4.6,
+   "scores": {
+    "zh": {
+     "article": [
+      73,
+      81
+     ],
+     "title": [
+      70,
+      79
+     ],
+     "date": [
+      69,
+      78
+     ],
+     "authors": [
+      51,
+      76
+     ],
+     "body": [
+      63,
+      76
+     ],
+     "all": [
+      39,
+      73
+     ]
+    },
+    "en": {
+     "article": [
+      92,
+      94
+     ],
+     "title": [
+      90,
+      90
+     ],
+     "date": [
+      88,
+      90
+     ],
+     "authors": [
+      76,
+      91
+     ],
+     "body": [
+      80,
+      92
+     ],
+     "all": [
+      60,
+      87
+     ]
+    }
+   }
+  },
+  {
+   "name": "webxtract 0.0.6 Markdown",
+   "ms": 7.9,
+   "scores": {
+    "zh": {
+     "article": [
+      73,
+      81
+     ],
+     "title": [
+      76,
+      79
+     ],
+     "date": [
+      75,
+      78
+     ],
+     "authors": [
+      52,
+      76
+     ],
+     "body": [
+      69,
+      76
+     ],
+     "all": [
+      43,
+      73
+     ]
+    },
+    "en": {
+     "article": [
+      92,
+      94
+     ],
+     "title": [
+      90,
+      90
+     ],
+     "date": [
+      88,
+      90
+     ],
+     "authors": [
+      76,
+      91
+     ],
+     "body": [
+      80,
+      92
+     ],
+     "all": [
+      60,
+      87
+     ]
+    }
+   }
+  }
+ ],
+ "pagesRead": [
+  {
+   "url": "https://dynomight.net/feed-readers/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "date",
+     "all"
+    ],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://steveblank.com/2026/12/14/what-we-learned-at-the-lean-educator-conference/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "title",
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://matduggan.com/biking-through-your-feelings-in-copenhagen/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.seangoedecke.com/2026-wrapup/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://simone.org/seeding/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://nesbitt.io/2026/12/23/this-week-in-source-control.html",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://shkspr.mobi/blog/2026/12/detecting-sewage-pipe-overflows-with-cheap-zigbee-sensors-z3-sj-snzb-05p/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://borretti.me/article/human-knowledge-and-misuse-risk/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://tedium.co/2026/12/20/google-search-ftc-public-reaction/?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+tedium",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://jyn.dev/rust-needs-to-decentralize/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://refactoringenglish.com/blog/tech-stack-first-book/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://repebble.com/blog/mega-pebble-software-update",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://computer.rip/2026-12-23-advent-23.html",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://blog.jim-nielsen.com/2026/links-links-links/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://garymarcus.substack.com/p/how-bad-might-things-get",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://blog.coredump.cx/p/basic-beep-theory",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://minimaxir.com/2026/12/nano-banana-3/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://evanhahn.com/helmet-9/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://idiallo.com/blog/whats-that-file-on-your-computer",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://xeiaso.net/blog/2026/anubis-v2-hcl/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://danieldelaney.net/cogito/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [
+     "article"
+    ],
+    "webxtract 0.0.3": [
+     "authors"
+    ],
+    "webxtract 0.0.6": [
+     "authors"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors"
+    ]
+   }
+  },
+  {
+   "url": "https://blog.miguelgrinberg.com/post/i-have-post-quantum-depression",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.riotimesonline.com/um-kadada-drone-strike-north-darfur-16-killed-ministry-says/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6088637/when-christmas-went-viral",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "authors",
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "authors",
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "body",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://theprovince.com/sports/soccer/vancouver-whitecaps/whitecaps-ranko-veselinovic-says-goodbye/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://thedailywtf.com/articles/reading-many-pages",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.lightstalking.com/november-2026-photo-contest-winners-contrasting-textures/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://www.androidauthority.com/youtube-buffering-playback-issues-3749843/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.hiddenbrain.org/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [
+     "article"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "article"
+    ]
+   }
+  },
+  {
+   "url": "https://www.crikey.com.au/2026/12/23/treaty-victoria-protest-jess-wilson-mandate-democracy/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.moneycrashers.com/work-past-65-retirement-savings/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "date",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "date",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "date",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://phys.org/news/2026-12-arizona-host-rapid-response-sterile.html",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "body",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://tagn.wordpress.com/2026/12/23/battle-net-30-year-timewalking-report-raises-more-questions-than-it-answers/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.irishcentral.com/travel/things-to-do-in-ireland/christmas-opw-heritage-sites-2026",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://probablyscience.libsyn.com/episode-626-dax-jordan",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [
+     "title",
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "title",
+     "all"
+    ],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.bd24live.com/sheikh-hasinas-return-the-hard-reality-behind-the-announcements/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.thelocal.it/20261223/today-in-italy-a-roundup-of-the-latest-news-on-wednesday-149",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "body",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://iol.co.za/technology/2026-12-24-the-cyber-assault-on-transnet-highlights-kasperskys-caution-regarding-south-africas-preparedness-for-cyber-threats/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.macstories.net/stories/introducing-three-new-apple-clis-and-mcp-servers-notesctl-mailctl-and-photoctl/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.atlasobscura.com/places/stone-bridge",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "body",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://bleedingcool.com/tv/the-rockford-files-showrunner-on-boreanazs-take-endorsement-more/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://cheezburger.com/47767045/grandparents-stop-to-get-ice-cream-with-their-12-15-and-18-year-old-grandchildren-and-refuse-to",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.newinbooks.com/top-mystery-and-thriller-books-to-read-in-2026-2026/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "body",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://financialpost.com/news/news-of-the-day-gdp-growth-rate-expectations-last-minute-tax-actions-the-earnings-mirage-gold-price-rebound-and-more/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "body",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://uxmovement.com/forms/why-you-should-hide-your-optional-form-fields/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "body",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://www.topgear.com.ph/news/motoring-news/5-infrastructure-projects-wishlist-2027-a6938-20261223",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://thenextweb.com/news/young-jin-cho-roze-ai-fire-forecasting",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://makeupandbeautyblog.com/just-for-fun/sundays-with-tabs-the-cat-makeup-and-beauty-blog-mascot-vol-878/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "date",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "date",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "date",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://wellkeptwallet.com/silver-calculator/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.droid-life.com/2026/12/23/why-does-verizons-30-simplicity-plan-still-seem-like-the-ultimate-value/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://postsecret.com/2026/12/19/postsecret-the-show-5/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.soccernews.com/roma-chelsea-jamie-gittens-manu-kone-transfer/410576/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.football365.com/news/pochettino-and-iraola-should-get-same-patience-as-winning-bell-end",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://affordanything.com/latte-factor-david-bach/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "body",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://www.escapistmagazine.com/ftc-sues-roblox-and-ceo-david-baszucki-over-child-safety-as-texas-settles-for-75-million/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "body",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://www.moneyunder30.com/credit-reporting-complaints-2026/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.loveandoliveoil.com/2026/12/white-chocolate-gingerbread-blondies.html",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://iso.500px.com/photographing-holiday-gatherings-without-missing-the-moment/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://www.indiewire.com/news/trailers/anything-but-ghosts-trailer-curry-barker-obsession-1235238469/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "body",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://developertea.com/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [
+     "article"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "article"
+    ]
+   }
+  },
+  {
+   "url": "https://theinspiredroom.net/decorating-the-snug-as-a-christmas-guest-room/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://www.bikeexif.com/hammerbike-harley-davidson-wlc-chopper",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/regions/1013625/5-injured-in-explosion-at-alleged-fireworks-store-in-bulacan/story/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://www.cultofmac.com/reviews/edifier-mr5-studio-monitors-review",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.bmwblog.com/2026/12/23/bmw-study-1-in-4-belgian-drivers-go-electric/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://tass.com/world/2240397",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.elle.com/fashion/trend-reports/a74763867/emily-in-paris-season-6-best-outfits/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://se-radio.net/2026/12/se-radio-751-hari-krishnan-on-intent-driven-development/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "body",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://dailypost.ng/2026/12/24/transport-unions-endorse-abiodun-for-senate-as-governor-promises-more-rural-roads/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-wednesday-december-23-2026",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.freepressjournal.in/pune/pune-gst-officer-absconds-after-acb-trap-in-30000-bribery-case",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.irishexaminer.com/sport/rugby/arid-41954239.html",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://hbr.org/podcast/2026/12/best-of-ideacast-the-right-way-to-form-new-habits",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": [
+     "body",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://petapixel.com/2026/12/23/trail-camera-captures-wild-lynx-playing-with-a-ball/",
+   "lang": "en",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.phodal.com/blog/software-factory-beyond-coding-agent/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://ioerr.github.io/posts/changshou-de-yuandongli/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://h89.cn/archives/929.html",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://blog.always1ov.com/posts/magpie-shared-rules-sync/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://lu.wiki/blog/2026-12-24-glm54-license-rewrite/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://cosmo-polite.com/2026%e5%b9%b4%e7%bb%88%e6%80%bb%e7%bb%93%e9%97%ae%e5%8d%b7%ef%bc%9a%e6%af%8f%e5%b9%b4%e9%83%bd%e8%a6%81%e9%97%ae%e8%87%aa%e5%b7%b1%e7%9a%8440%e4%b8%aa%e9%97%ae%e9%a2%98/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "title",
+     "date",
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "date",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "date",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "date",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://sheep5.net/archives/26122413",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.futseyi.com/blog/yunamo-cloudflare-domain-redirect/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://blog.devtang.com/2026/12/12/life-choice-distant-savior/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "authors",
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://afoo.me/posts/2026-12-22-a-letter-from-chatgpt.html",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://kn007.net/topics/input-audience-id2-and-focal-clear-mg/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://hjr-ovo.github.io/posts/6-system-architecture-2/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "http://whyes.org/2026/demand-atezo-bev-tace-esmo-asia",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://gujianzhu.wiki/architecture/dulesi/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [
+     "authors",
+     "body"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "body"
+    ]
+   }
+  },
+  {
+   "url": "https://innei.in/notes/2026/12/22/two-halves-of-the-world-big-sleep-theory",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "article"
+    ],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [
+     "article"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "article"
+    ]
+   }
+  },
+  {
+   "url": "https://outtascope.com/zh/writing/flux2-pixel-art-lora/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://halfair.top/posts/81944",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://seo.g2soft.net/2026/12/22/upgrade-movabletype-933.html",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://koukyo.site/posts/browser-automation-for-agents/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "date",
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "date",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "date",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://blog.abb00717.com/%E7%B4%80%E9%8C%84/Hack-The-Box/Machines/Access",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://huhuhang.com/post/thinking/why-i-prefer-pocket-sized-books",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://qiangwaikan.com/surfshark-review/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://blog.diqigan.cn/posts/geek/ai-home-network-diagnosis-dns-16x.html",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://51.ruyo.net/19847.html",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": [
+     "body",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://102no.com/2026/12/10/zai-cheng-shi-li-la-lian/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [
+     "article",
+     "title",
+     "date",
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "article",
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://blog.neoluminos.net/2026/12/23/Digital-Age-and-Intimacy/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://crossoverjie.top/2026/12/16/fitness/ai-fitness/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://happyxiao.com/flow/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "article"
+    ],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [
+     "article",
+     "title",
+     "date",
+     "body"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "article"
+    ]
+   }
+  },
+  {
+   "url": "https://blog.fantasticmao.cn/moments/#moment-1797507720",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "article"
+    ],
+    "webxtract 0.0.3": [
+     "article"
+    ],
+    "webxtract 0.0.6": [
+     "article"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "article"
+    ]
+   }
+  },
+  {
+   "url": "https://shuzhi.zone/en/blog/my-grandmother/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://0x8.net/post/wd_my_cloud_rtc_clock_glitch_causing_ipv4_renewal_issues/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://blog.mountaye.com/articles/who-studies-cell-system-biology",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://blog.laoda.de/archives/claude-fixed-exit-ip",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "http://blog.zhouyiran.link/2026/12/20/Weekly-Issue-TBD/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://www.chenshaowen.com/blog/specify-3fs-files-to-specific-node.html",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.bmpi.dev/self/my-trading-system-v9b/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "authors",
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://blog.canyie.top/2026/12/09/CVE-2026-45528/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://shenye.indevs.in/post/7",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://kaix.in/2026/1220/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://kaffa.im/kaffaweb-bazhu",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "title",
+     "all"
+    ],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://white-ceiling.bearblog.dev/3065/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://newzone.top/posts/2026-12-18-reflowpdf-mobile.html",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "date",
+     "all"
+    ],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://luoruihuan.top/posts/2026-12-20-ai-workflow-gap/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://blog.bxaw.name/archives/Life-Is-Getting-Busy-Again.html",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://xiaochopin.github.io/2026/12/21/fuck-ai",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://blog.ichr.me/post/mihomo-tailscale-netbird/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://naiwenel.com/posts/rpg_maker_festival_2027",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://varzy.me/posts/the-sky-mirror",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://albertindex.cn/blog/14",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://miaotony.xyz/2026/12/03/Projects_MetroChan/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "date",
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "date",
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "date",
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://www.ftium4.com/ux-weekly-301.html",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [
+     "article",
+     "title",
+     "date",
+     "authors",
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "article"
+    ]
+   }
+  },
+  {
+   "url": "https://www.zhangxinxu.com/wordpress/2026/12/cpu-pressure-observer/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://baiyun.me/ai-agent-remote-control",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://heyuanfei.com/post/20261213-ai-game/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://blog.lushuyu.com/656.html",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://song.al/2026haowu",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://are.ink/post/agent-search/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://saber2pr.top/zh/essays/3854724251/1460389275/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://www.cheshirex.com/11862.html",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "body",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://www.watchinese.com/article/2026/28955",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.cna.com.tw/news/aipl/202612240197.aspx",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "body",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://www.managertoday.com.tw/books/view/73672",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "authors",
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "article",
+     "title",
+     "date",
+     "authors",
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "article"
+    ]
+   }
+  },
+  {
+   "url": "https://www.landian.news/archives/156551.html",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "authors"
+    ],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.cosmopolitan.com/tw/fashion/bag-shoe-accessories/a74727095/emphasisyuyu/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.civilmedia.tw/archives/142746",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://www.coolloud.org.tw/node/99578",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.cool3c.com/article/255125",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [
+     "title",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "title",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://www.ithome.com/1/046/952.htm",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://www.chinanews.com.cn/ty/2026/12-24/10754101.shtml",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "article",
+     "title",
+     "date",
+     "authors",
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "article",
+     "authors",
+     "body",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://www.gvm.com.tw/article/135575",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592416.htm",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [
+     "authors",
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "body",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://unwire.pro/2026/12/24/tesla-texas-terafab-investment-grant/%e5%be%ae%e9%9b%bb%e5%ad%90%e6%a5%ad/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.vogue.com.tw/article/蜜粉-蜜粉餅-蜜粉餅如何用",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "body",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://technews.tw/2026/12/24/usaf-museum-confirmed-nasa-is-finding-parts-for-sr-71/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://sports.ltn.com.tw/news/breakingnews/5682799",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://www.leiphone.com/category/robot/5N373uzack6mXuLN.html",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.infoq.cn/article/xzOlUs0Gl76uEBkW27d3?utm_source=rss&utm_medium=article",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [
+     "article",
+     "title",
+     "date",
+     "body",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "article"
+    ]
+   }
+  },
+  {
+   "url": "https://www.freebuf.com/news/520110.html",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "title",
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "title",
+     "authors",
+     "all"
+    ]
+   }
+  },
+  {
+   "url": "https://www.pcmarket.com.hk/harmonyos-ecosystem-academy-macau-youth-developers/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.elle.com/tw/fashion/flash/a74787437/louis-vuitton-visionary-journeys-hong-kong/",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [],
+    "webxtract 0.0.3": [],
+    "webxtract 0.0.6": [],
+    "webxtract 0.0.6 Markdown": []
+   }
+  },
+  {
+   "url": "https://www.huxiu.com/article/4916598.html?f=rss",
+   "lang": "zh",
+   "wrong": {
+    "peel v6.1": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.3": [
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6": [
+     "title",
+     "authors",
+     "all"
+    ],
+    "webxtract 0.0.6 Markdown": [
+     "title",
+     "authors",
+     "all"
+    ]
+   }
+  }
+ ]
+}

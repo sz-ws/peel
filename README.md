@@ -21,7 +21,7 @@ One JavaScript file with a small model inside. It runs in Node, browsers and Clo
 </div>
 
 > [!IMPORTANT]
-> peel is big for what it does: 593 KB gzipped, about six times the size of [webxtract](https://github.com/taehnkim/webxtract), and about five times slower. If size or speed matters most to you, use webxtract. See [the trade-off](#the-trade-off).
+> peel is big for what it does: 593 KB gzipped, about six times the size of [webxtract](https://github.com/taehnkim/webxtract), and nine to sixteen times slower. If size or speed matters most to you, use webxtract. See [the trade-off](#the-trade-off).
 
 ## Status
 
@@ -85,13 +85,34 @@ npx wrangler deploy
 
 Against [webxtract](https://github.com/taehnkim/webxtract), on the same pages with the same scoring.
 
+### webxtract 0.0.6
+
+webxtract got a new model on 2026-12-23. The next day both read 175 new articles from 174 sites, all published that month and none from a site peel was trained on.
+
+| Field | Chinese peel | Chinese webxtract 0.0.6 | English peel | English webxtract 0.0.6 |
+|---|---:|---:|---:|---:|
+| Is it an article? | **96.3%** | 90.1% | **98.9%** | 97.9% |
+| Title | **97.5%** | 96.2% | 98.9% | **100.0%** |
+| Date | **97.4%** | 96.2% | **100.0%** | 97.8% |
+| Authors | **73.7%** | 68.4% | **86.8%** | 83.5% |
+| Text | **98.7%** | 90.8% | **94.6%** | 87.0% |
+| All four right | **69.9%** | 58.9% | **81.6%** | 69.0% |
+
+- These are webxtract's scores in Markdown mode, the better of its two. In plain text, its default, it gets all four right on 53.4% of the Chinese and 69.0% of the English pages.
+- With 81 Chinese and 94 English pages, a gap of a few points can be chance.
+- The answers were labeled twice by Claude Sonnet and scored only where both agreed. Page by page: [fresh-2026-12-24.json](benchmarks/fresh-2026-12-24.json).
+
+### webxtract 0.0.3
+
+The larger test, from 2026-12-23. webxtract 0.0.6 has not been run on it.
+
 <!-- benchmarks: written by scripts/charts.mjs -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/benchmark-en-dark.svg">
-  <img src="assets/benchmark-en-light.svg" alt="Articles read correctly: peel v6.1, webxtract">
+  <img src="assets/benchmark-en-light.svg" alt="Articles read correctly: peel v6.1, webxtract 0.0.3">
 </picture>
 
-| Field | Chinese peel | Chinese webxtract | English peel | English webxtract |
+| Field | Chinese peel | Chinese webxtract 0.0.3 | English peel | English webxtract 0.0.3 |
 |---|---:|---:|---:|---:|
 | Is it an article? | **95.7%** | 94.3% | **96.9%** | 94.5% |
 | Title | **98.2%** | 97.2% | **98.9%** | 93.9% |
@@ -102,7 +123,7 @@ Against [webxtract](https://github.com/taehnkim/webxtract), on the same pages wi
 
 <details><summary>News and blogs</summary>
 
-| Field | Chinese news peel | Chinese news webxtract | Chinese blogs peel | Chinese blogs webxtract | English news peel | English news webxtract | English blogs peel | English blogs webxtract |
+| Field | Chinese news peel | Chinese news webxtract 0.0.3 | Chinese blogs peel | Chinese blogs webxtract 0.0.3 | English news peel | English news webxtract 0.0.3 | English blogs peel | English blogs webxtract 0.0.3 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Is it an article? | **94.2%** | 93.4% | **97.2%** | 95.1% | **96.3%** | 94.6% | **97.7%** | 94.3% |
 | Title | 98.6% | **99.1%** | **97.9%** | 95.5% | 98.6% | **99.5%** | **99.4%** | 86.0% |
@@ -114,7 +135,7 @@ Against [webxtract](https://github.com/taehnkim/webxtract), on the same pages wi
 </details>
 <!-- /benchmarks -->
 
-- **Where webxtract wins:** titles and authors of English news, and titles of Chinese news.
+- **Where webxtract 0.0.3 wins:** titles and authors of English news, and titles of Chinese news.
 - **The answers** were labeled twice by Claude Haiku 5.5 and scored only where both agreed. No person checked them.
 - **Four of the test sites** were looked at while fixing v6.1. Without the three English ones, the English title score is 99.2%.
 
@@ -122,21 +143,21 @@ More in the [model card](MODEL_CARD.md) and the [scores of every version](BENCHM
 
 ## The trade-off
 
-| Measure | peel | webxtract |
-|---|---:|---:|
-| Download, gzipped | 593 KB | **94 KB** |
-| Unpacked | 905 KB | **204 KB** |
-| One page, Apple M3 Pro | 30 ms | **6 ms** |
-| One page, Intel N100 | 86 ms | **16 ms** |
-| All four right, Chinese | **68.6%** | 43.9% |
-| All four right, English | **74.5%** | 67.2% |
+| Measure | peel | webxtract 0.0.6 | webxtract 0.0.3 |
+|---|---:|---:|---:|
+| Download, gzipped | 593 KB | **91 KB** | 95 KB |
+| Unpacked | 905 KB | 229 KB | **204 KB** |
+| One page, Apple M3 Pro | 30 ms | not measured | **6 ms** |
+| One page, Intel N100 | 75 ms | **5 ms** (Markdown 8 ms) | 14 ms |
+| All four right, Chinese, new pages | **69.9%** | 58.9% | 49.3% |
+| All four right, English, new pages | **81.6%** | 69.0% | 67.8% |
 
-Sizes are of peel 6.1.0 and webxtract 0.0.3 from npm. Times are medians; those on the N100 are from 138 real pages.
+Sizes are of peel 6.1.0 and webxtract from npm. Times are medians; those on the N100 are from the 175 new pages.
 
-**Where the size goes.** Nearly half of the unpacked file is one small network that finds people's names. An earlier peel, v4.1, was 71 KB and already got 67.1% and 68.8% in the last two rows, but it could not work without a `words.json`, a short list of words written by hand. The list was small. Needing it at all was the problem, so v6 has none: every clue it uses was learned. That is a choice, and most of the extra 520 KB is its price. English authors and dates also got better along the way.
+**Where the size goes.** Nearly half of the unpacked file is one small network that finds people's names. An earlier peel, v4.1, was 71 KB and already got all four right on 67.1% (Chinese) and 68.8% (English) of the larger test, but it could not work without a `words.json`, a short list of words written by hand. The list was small. Needing it at all was the problem, so v6 has none: every clue it uses was learned. That is a choice, and most of the extra 520 KB is its price. English authors and dates also got better along the way.
 
 **Which one to pick**
-- **webxtract** for a page people download, a tight CPU limit, or mostly English news.
+- **webxtract** for a page people download, or a tight CPU limit.
 - **peel** for Chinese, for blogs, or on a server where half a megabyte does not matter.
 
 ## How it works

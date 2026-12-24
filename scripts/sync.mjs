@@ -4,7 +4,7 @@ import { createRequire } from 'node:module'
 import path from 'node:path'
 const from = path.resolve(process.argv[2] ?? '../peel'), to = path.resolve(import.meta.dirname, '..'), at = (...p) => path.join(to, ...p)
 const { build } = createRequire(path.join(from, 'package.json'))('esbuild')
-for (const f of ['dist/peel.js', 'dist/peel.d.ts', 'BENCHMARKS.md', 'benchmarks/history.json', 'assets/peel-logo.png']) { mkdirSync(path.dirname(at(f)), { recursive: true }); cpSync(path.join(from, f), at(f)) }
+for (const f of ['dist/peel.js', 'dist/peel.d.ts', 'BENCHMARKS.md', 'benchmarks/history.json', 'benchmarks/fresh-2026-12-24.json', 'assets/peel-logo.png']) { mkdirSync(path.dirname(at(f)), { recursive: true }); cpSync(path.join(from, f), at(f)) }
 // The Markdown writer needs the page splitter, which is not exported by dist/peel.js.
 await build({ entryPoints: [path.join(from, 'src/parse.js')], bundle: true, minify: true, format: 'esm', target: 'es2023', charset: 'utf8', outfile: at('dist/parse.js') })
 rmSync(at('worker/src/reader'), { recursive: true, force: true }); mkdirSync(at('worker/src/reader'), { recursive: true })
